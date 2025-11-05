@@ -1,0 +1,145 @@
+/* site.css - Improved Japanese Premium UI */
+
+/* Base Layout */
+.main-content {
+    min-height: calc(100vh - 200px);
+    background: #FAFAFA;
+    padding-top: 40px;
+    padding-bottom: 60px;
+}
+
+/* Central Container */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2.5rem;
+}
+
+/* Breadcrumb */
+.breadcrumb {
+    margin-bottom: 2.5rem;
+    font-size: 0.9rem;
+    color: #7A7A7A;
+    letter-spacing: 0.5px;
+}
+
+.breadcrumb a {
+    color: #5C7AEA;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.breadcrumb a:hover {
+    color: #3B5AD8;
+}
+
+/* Page Header */
+.page-header {
+    text-align: center;
+    margin-bottom: 3.5rem;
+    padding-bottom: 1.5rem;
+    position: relative;
+}
+
+.page-title {
+    font-size: 2.4rem;
+    color: #2E2E2E;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.page-header::after {
+    content: "";
+    display: block;
+    width: 90px;
+    height: 3px;
+    margin: 12px auto 0;
+    background: linear-gradient(90deg, #92B6F0, #D6C7F7);
+    border-radius: 2px;
+}
+
+/* Sitemap Card Grid */
+.sitemap-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+    gap: 2rem;
+}
+
+/* Card Box */
+.sitemap-section {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 2rem;
+    border: 1px solid #E6E6E6;
+    box-shadow: 0px 6px 20px rgba(0,0,0,0.04);
+    transition: 0.3s ease;
+    animation: fadeInUp 0.6s ease forwards;
+}
+
+.sitemap-section:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 35px rgba(0,0,0,0.08);
+}
+
+/* Section Title */
+.section-title {
+    font-size: 1.25rem;
+    color: #3B5AD8;
+    margin-bottom: 1.4rem;
+    border-bottom: 2px solid #D6DEFF;
+    padding-bottom: 0.6rem;
+    font-weight: 600;
+}
+
+/* Link List */
+.sitemap-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.sitemap-list li {
+    margin-bottom: 0.75rem;
+    position: relative;
+    padding-left: 1.2rem;
+}
+
+.sitemap-list li::before {
+    content: "▸";
+    position: absolute;
+    left: 0;
+    top: 2px;
+    font-size: 0.8rem;
+    color: #5C7AEA;
+}
+
+.sitemap-list a {
+    color: #2D2D2D;
+    padding: 0.35rem 0.5rem;
+    border-radius: 6px;
+    display: inline-block;
+    transition: 0.3s ease;
+}
+
+.sitemap-list a:hover {
+    background: #EEF2FF;
+    color: #3B5AD8;
+}
+
+/* Footer Note */
+.sitemap-footer {
+    text-align: center;
+    margin-top: 3.5rem;
+    padding: 2rem;
+    background: #F8F9FF;
+    border-radius: 10px;
+    border: 1px solid #E6E6E6;
+    font-size: 0.95rem;
+    color: #666;
+}
+
+/* Fade Animation */
+@keyframes fadeInUp {
+    0% { opacity: 0; transform: translateY(20px); }
+    100% { opacity: 1; transform: translateY(0); }
+}
